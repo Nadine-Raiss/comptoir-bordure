@@ -73,6 +73,43 @@ a {
   color: var(--texte-doux);
 }
 
+.attente__video {
+  margin: 0;
+  width: min(100%, 720px);
+  padding: var(--pas);
+  border: 1px solid var(--ambre);
+  border-radius: var(--rayon);
+  background: linear-gradient(
+    180deg,
+    rgba(255, 201, 74, 0.08),
+    rgba(17, 26, 46, 0.6)
+  );
+  box-shadow: 0 0 24px rgba(255, 201, 74, 0.12);
+  clip-path: polygon(
+    12px 0,
+    100% 0,
+    100% calc(100% - 12px),
+    calc(100% - 12px) 100%,
+    0 100%,
+    0 12px
+  );
+}
+
+.attente__video-lecteur {
+  display: block;
+  width: 100%;
+  border-radius: calc(var(--rayon) - 4px);
+  background: #000;
+}
+
+.attente__video-legende {
+  margin-top: calc(var(--pas) / 2);
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--texte-doux);
+}
+
 .attente__point {
   width: 9px;
   height: 9px;

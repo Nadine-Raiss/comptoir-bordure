@@ -14,6 +14,21 @@
       <p class="attente__texte">
         Le catalogue est en cours de mise en rayon.
       </p>
+      <figure class="attente__video">
+        <video
+          class="attente__video-lecteur"
+          controls
+          preload="metadata"
+          poster="./videos/affiche.jpg"
+          aria-label="Presentation video du Comptoir de la Bordure"
+        >
+          <source src="./videos/presentation.mp4" type="video/mp4" />
+          Votre navigateur ne prend pas en charge la lecture video.
+        </video>
+        <figcaption class="attente__video-legende">
+          Presentation du comptoir
+        </figcaption>
+      </figure>
       <p class="attente__point" aria-hidden="true"></p>
     </main>
     <script type="module" src="./src/main.ts"></script>
