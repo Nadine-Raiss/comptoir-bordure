@@ -9,6 +9,7 @@ export default defineConfig({
     rollupOptions: {
       input: {
         accueil: 'index.html',
+        architecture: 'architecture.html',
       },
     },
   },

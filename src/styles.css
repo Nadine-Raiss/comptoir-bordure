@@ -119,6 +119,14 @@ a {
   animation: pulsation 2s ease-in-out infinite;
 }
 
+.attente__lien {
+  margin-top: calc(var(--pas) * 2);
+  font-size: 0.85rem;
+  letter-spacing: 0.04em;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 @keyframes pulsation {
   0%,
   100% {
